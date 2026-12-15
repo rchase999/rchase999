@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges" role="img">
+  <title>Power BI Forge · bar chart</title>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#40579e"/><stop offset="1" stop-color="#bd8fd8"/></linearGradient></defs>
+  <path fill="url(#sky)" d="M3 0h26v1h2v2h1v26h-1v2h-2v1H3v-1H1v-2H0V3h1V1h2z"/>
+  <path fill="#ffffff" d="M3 0h26v1H3zM1 1h2v1H1zM29 1h2v1h-2zM0 3h1v25H0zM5 22h6v1H5zM0 23h9v1H0zM25 18h5v1h-5zM27 19h5v1h-5z" opacity=".23"/>
+  <path fill="#382453" d="M0 26h3v-1h3v2h4v-1h5v1h6v-1h6v-2h2v2h3v3h-1v2h-2v1H3v-1H1v-2H0z" opacity=".4"/>
+  <path fill="#cdbeff" d="M4 8h1v1h-1z"/>
+  <path fill="#cdbeff" d="M16 3h1v1h-1z"/>
+  <path fill="#cdbeff" d="M29 14h1v1h-1z"/>
+  <path fill="#cdbeff" d="M2 19h1v1h-1z"/>
+  <path fill="#cdbeff" d="M23 5h1v1h-1z"/>
+  <path fill="#cdbeff" d="M9 4h1v1h-1z"/>
+  <path fill="#4e346f" d="M7 28h18v1h-18z"/>
+  <path fill="#201b40" d="M19 6h8v22h-8z"/>
+  <path fill="#ffe05b" d="M20 7h6v20h-6z"/>
+  <path fill="#fff9ac" d="M20 7h6v1h-6z"/>
+  <path fill="#f4a833" d="M24 8h2v19h-2z"/>
+  <path fill="#fff9ac" d="M20 7h1v19h-1z"/>
+  <path fill="#201b40" d="M12 12h8v16h-8z"/>
+  <path fill="#ffaf45" d="M13 13h6v14h-6z"/>
+  <path fill="#ffdf78" d="M13 13h6v1h-6z"/>
+  <path fill="#f47a38" d="M17 14h2v13h-2z"/>
+  <path fill="#ffdf78" d="M13 13h1v13h-1z"/>
+  <path fill="#201b40" d="M5 18h8v10h-8z"/>
+  <path fill="#ff7654" d="M6 19h6v8h-6z"/>
+  <path fill="#ffbf6f" d="M6 19h6v1h-6z"/>
+  <path fill="#d9415c" d="M10 20h2v7h-2z"/>
+  <path fill="#ffbf6f" d="M6 19h1v7h-1z"/>
+  <path fill="#fff7ce" d="M5 14h2v-2h2v-2h2V8H9V6h8v7h-2v-2h-2v2h-2v2H9v2H5z"/>
+  <path fill="#fff7ce" d="M22 3h1v1h1v1h-1v1h-1v-1h-1v-1h1z"/>
+  <path fill="#ffad75" d="M5 5h1v1h1v1h-1v1h-1v-1h-1v-1h1z"/>
+  <path fill="#fff7ce" d="M28 14h1v1h1v1h-1v1h-1v-1h-1v-1h1z"/>
+</svg>

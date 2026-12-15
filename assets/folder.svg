@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 20 20" shape-rendering="crispEdges" role="img">
+  <title>Projects</title>
+  <path fill="#201b40" d="M2 2h6v1h2v1h8v1h1v11h-1v1H2v-1H1V3h1z"/>
+  <path fill="#ee7a44" d="M2 3h6v1h1v1h9v4H2z"/>
+  <path fill="#ffc659" d="M2 7h16v9H2z"/>
+  <path fill="#fff6a8" d="M2 7h16v1h-16z"/>
+  <path fill="#ff914f" d="M2 14h16v2h-16z"/>
+  <path fill="#ffe8a2" d="M11 10h5v2h-5z"/>
+</svg>

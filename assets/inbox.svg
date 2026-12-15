@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges" role="img">
+  <title>Email Cleaner 1000 · clean inbox</title>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#464b94"/><stop offset="1" stop-color="#ec879d"/></linearGradient></defs>
+  <path fill="url(#sky)" d="M3 0h26v1h2v2h1v26h-1v2h-2v1H3v-1H1v-2H0V3h1V1h2z"/>
+  <path fill="#ffffff" d="M3 0h26v1H3zM1 1h2v1H1zM29 1h2v1h-2zM0 3h1v25H0zM5 22h6v1H5zM0 23h9v1H0zM25 18h5v1h-5zM27 19h5v1h-5z" opacity=".23"/>
+  <path fill="#382453" d="M0 26h3v-1h3v2h4v-1h5v1h6v-1h6v-2h2v2h3v3h-1v2h-2v1H3v-1H1v-2H0z" opacity=".4"/>
+  <path fill="#cdbeff" d="M4 8h1v1h-1z"/>
+  <path fill="#cdbeff" d="M16 3h1v1h-1z"/>
+  <path fill="#cdbeff" d="M29 14h1v1h-1z"/>
+  <path fill="#cdbeff" d="M2 19h1v1h-1z"/>
+  <path fill="#cdbeff" d="M23 5h1v1h-1z"/>
+  <path fill="#cdbeff" d="M9 4h1v1h-1z"/>
+  <path fill="#4e346f" d="M7 28h18v1h-18z"/>
+  <path fill="#201b40" d="M5 9h22v1h1v15h-1v1H5v-1H4V10h1z"/>
+  <path fill="#ff7386" d="M5 10h22v15h-22z"/>
+  <path fill="#c9486d" d="M6 11h20v13h-20z"/>
+  <path fill="#ffbd90" d="M6 11h20v2h-1v1h-2v1h-2v1h-2v1h-2v1h-2v-1h-2v-1h-2v-1H9v-1H7v-1H6z"/>
+  <path fill="#fff7ce" d="M5 10h22v2h-2v1h-2v1h-2v1h-2v1h-2v1h-2v-1h-2v-1h-2v-1H9v-1H7v-1H5z"/>
+  <path fill="#ff8d79" d="M5 14h2v1h2v1h2v1h2v1h-2v1H9v1H7v1H5zM27 14h-2v1h-2v1h-2v1h-2v1h2v1h2v1h2v1h2z"/>
+  <path fill="#ffac82" d="M6 22h2v-1h2v-1h2v-1h2v1h4v-1h2v1h2v1h2v1h2v2H6z"/>
+  <path fill="#fff7ce" d="M5 5h1v1h1v1h-1v1h-1v-1h-1v-1h1z"/>
+  <path fill="#fff7ce" d="M28 19h1v1h1v1h-1v1h-1v-1h-1v-1h1z"/>
+  <path fill="#fff7ce" d="M22 2h1v3h1v1h3v1h-3v1h-1v3h-1V8h-1V7h-3V6h3V5h1z"/>
+</svg>

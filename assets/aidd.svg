@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges" role="img">
+  <title>aidd · command prompt</title>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6251a2"/><stop offset="1" stop-color="#ed91a0"/></linearGradient></defs>
+  <path fill="url(#sky)" d="M3 0h26v1h2v2h1v26h-1v2h-2v1H3v-1H1v-2H0V3h1V1h2z"/>
+  <path fill="#ffffff" d="M3 0h26v1H3zM1 1h2v1H1zM29 1h2v1h-2zM0 3h1v25H0zM5 22h6v1H5zM0 23h9v1H0zM25 18h5v1h-5zM27 19h5v1h-5z" opacity=".23"/>
+  <path fill="#382453" d="M0 26h3v-1h3v2h4v-1h5v1h6v-1h6v-2h2v2h3v3h-1v2h-2v1H3v-1H1v-2H0z" opacity=".4"/>
+  <path fill="#cdbeff" d="M4 8h1v1h-1z"/>
+  <path fill="#cdbeff" d="M16 3h1v1h-1z"/>
+  <path fill="#cdbeff" d="M29 14h1v1h-1z"/>
+  <path fill="#cdbeff" d="M2 19h1v1h-1z"/>
+  <path fill="#cdbeff" d="M23 5h1v1h-1z"/>
+  <path fill="#cdbeff" d="M9 4h1v1h-1z"/>
+  <path fill="#4e346f" d="M7 28h18v1h-18z"/>
+  <path fill="#201b40" d="M7 6h18v1h2v2h1v12h-1v2h-2v1h-5v1h3v1h1v2H8v-2h1v-1h3v-1H7v-1H5v-2H4V9h1V7h2z"/>
+  <path fill="#9c9aff" d="M12 26h2v-3h4v3h4v1H10v-1zM6 9h20v11h-1v2H7v-2H6z"/>
+  <path fill="#cdbeff" d="M6 8h19v1h1v11h-1v1H6z"/>
+  <path fill="#fff7ce" d="M7 8h17v1h-17z"/>
+  <path fill="#fff7ce" d="M6 9h1v10h-1z"/>
+  <path fill="#201b40" d="M8 10h16v9h-16z"/>
+  <path fill="#74ffe0" d="M10 11h2v1h1v1h1v1h1v1h-1v1h-1v1h-1v1h-2v-1h1v-1h1v-1h1v-1h-1v-1h-1v-1h-1zM16 16h5v2h-5z"/>
+  <path fill="#74ffe0" d="M22 20h2v1h-2z"/>
+  <path fill="#fff7ce" d="M27 4h1v1h1v1h-1v1h-1v-1h-1v-1h1z"/>
+  <path fill="#ffad75" d="M3 12h1v1h1v1h-1v1h-1v-1h-1v-1h1z"/>
+</svg>
